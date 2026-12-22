@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI ASSIT</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">AI</div>
+        <div>
+          <h1>AI ASSIT</h1>
+          <p class="subtitle"><span id="saved-count">0</span> saved terms • open lookup</p>
+        </div>
+      </div>
+      <label class="switch" title="Turn AI ASSIT On or Off">
+        <input type="checkbox" id="toggle-enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div class="yt-banner" id="yt-banner">
+      <div class="yt-status-row">
+        <span class="yt-dot" id="yt-dot"></span>
+        <span id="yt-status-text">Checking YouTube tab...</span>
+      </div>
+      <p class="yt-hint">If YouTube was open before loading AI ASSIT, refresh it once.</p>
+      <button class="btn-refresh" id="refresh-yt-btn">Refresh YouTube Tab</button>
+    </div>
+
+    <section class="card-section">
+      <div class="section-header">
+        <span>QUICK DICTIONARY LOOKUP</span>
+        <button class="btn-link" id="toggle-add-btn">+ Add Word</button>
+      </div>
+
+      <div class="search-row">
+        <input
+          type="text"
+          id="dict-search"
+          class="input"
+          placeholder="Type any term (e.g., cognitive dissonance)..."
+        />
+        <button class="btn-search" id="search-btn">Search</button>
+      </div>
+
+      <div id="lookup-result" class="lookup-result" style="display:none;"></div>
+
+      <form id="add-term-form" class="add-form" style="display:none;">
+        <div class="row-2">
+          <input type="text" id="new-term" class="input" placeholder="Term (e.g., Epistemology)" required />
+          <select id="new-category" class="input">
+            <option value="Heavy">Heavy</option>
+            <option value="Expert">Expert</option>
+            <option value="AI & Tech">AI &amp; Tech</option>
+            <option value="Finance & Econ">Finance</option>
+            <option value="Philosophy">Philosophy</option>
+            <option value="Custom">Custom</option>
+          </select>
+        </div>
+        <textarea id="new-meaning" class="input textarea" placeholder="Meaning..." required></textarea>
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" id="cancel-add-btn">Cancel</button>
+          <button type="submit" class="btn-save">Save Term</button>
+        </div>
+        <p class="form-msg" id="form-msg"></p>
+      </form>
+    </section>
+
+    <section class="card-section">
+      <div class="section-header">
+        <span>DIFFICULTY FILTER</span>
+      </div>
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All (0)</button>
+        <button class="filter-btn" data-filter="heavy" id="filter-heavy">Heavy (0)</button>
+        <button class="filter-btn" data-filter="expert" id="filter-expert">Expert (0)</button>
+      </div>
+    </section>
+
+    <section class="card-section toggles-section">
+      <label class="toggle-row">
+        <span>Pause video when clicking a word</span>
+        <input type="checkbox" id="toggle-pause-click" />
+      </label>
+      <label class="toggle-row">
+        <span>Auto-save open dictionary lookups</span>
+        <input type="checkbox" id="toggle-auto-save" />
+      </label>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

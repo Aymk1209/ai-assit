@@ -1,0 +1,1190 @@
+{
+  "hallucination": {
+    "term": "Hallucination",
+    "category": "AI & Tech",
+    "meaning": "When an AI model generates confident-sounding information that is factually incorrect, fabricated, or not grounded in its input.",
+    "example": "The LLM produced a hallucination by citing a court case that never existed."
+  },
+  "transformer": {
+    "term": "Transformer",
+    "category": "AI & Tech",
+    "meaning": "A deep learning architecture introduced in 2017 that uses self-attention to process sequences of data (like text) in parallel.",
+    "example": "Modern large language models like GPT and Gemini are built on the transformer architecture."
+  },
+  "attention mechanism": {
+    "term": "Attention Mechanism",
+    "category": "AI & Tech",
+    "meaning": "A technique in neural networks that lets the model weigh the importance of different words or tokens relative to each other.",
+    "example": "The attention mechanism helps the model understand what 'it' refers to in a long sentence."
+  },
+  "fine-tuning": {
+    "term": "Fine-tuning",
+    "category": "AI & Tech",
+    "meaning": "Taking a pre-trained AI model and training it further on a smaller, specialized dataset to adapt it for a specific task.",
+    "example": "They used fine-tuning on medical transcripts to improve clinical accuracy."
+  },
+  "embeddings": {
+    "term": "Embeddings",
+    "category": "AI & Tech",
+    "meaning": "Numerical vector representations of words, sentences, or images that capture their semantic meaning in a mathematical space.",
+    "example": "Words with similar meanings sit close together as embeddings."
+  },
+  "tokenization": {
+    "term": "Tokenization",
+    "category": "AI & Tech",
+    "meaning": "The process of splitting text into smaller units called tokens (words, subwords, or characters) so an AI model can process it.",
+    "example": "Tokenization breaks 'unbelievable' into smaller subword pieces."
+  },
+  "backpropagation": {
+    "term": "Backpropagation",
+    "category": "AI & Tech",
+    "meaning": "An algorithm used to train neural networks by calculating error gradients from output back to input and updating weights.",
+    "example": "Backpropagation adjusts millions of weights to reduce prediction error."
+  },
+  "gradient descent": {
+    "term": "Gradient Descent",
+    "category": "AI & Tech",
+    "meaning": "An optimization method that iteratively adjusts model parameters in the direction that reduces the loss or error function.",
+    "example": "Gradient descent helps the model find the lowest error valley."
+  },
+  "overfitting": {
+    "term": "Overfitting",
+    "category": "AI & Tech",
+    "meaning": "When a machine learning model memorizes its training data too closely and fails to generalize to new, unseen data.",
+    "example": "The model scored 99% in training but failed in real life due to overfitting."
+  },
+  "latent space": {
+    "term": "Latent Space",
+    "category": "AI & Tech",
+    "meaning": "A compressed, abstract mathematical space where a model represents underlying features and patterns of data.",
+    "example": "Moving through latent space smoothly morphs one generated face into another."
+  },
+  "inference": {
+    "term": "Inference",
+    "category": "AI & Tech",
+    "meaning": "The phase where a trained AI model is run on new inputs to generate predictions, answers, or outputs.",
+    "example": "Optimizing inference speed makes the chatbot reply much faster."
+  },
+  "quantization": {
+    "term": "Quantization",
+    "category": "AI & Tech",
+    "meaning": "Reducing the numerical precision of a model's weights (e.g., from 16-bit to 4-bit) to make it smaller and faster.",
+    "example": "Quantization allows a large model to run locally on a laptop."
+  },
+  "multimodal": {
+    "term": "Multimodal",
+    "category": "AI & Tech",
+    "meaning": "Capable of understanding or generating multiple types of data, such as text, images, audio, and video together.",
+    "example": "A multimodal assistant can watch a video clip and answer questions about it."
+  },
+  "alignment": {
+    "term": "Alignment",
+    "category": "AI & Tech",
+    "meaning": "The practice of ensuring AI systems act in accordance with human values, intentions, and safety goals.",
+    "example": "AI alignment researchers study how to prevent models from pursuing unintended goals."
+  },
+  "reinforcement learning": {
+    "term": "Reinforcement Learning",
+    "category": "AI & Tech",
+    "meaning": "A training paradigm where an agent learns to make decisions by taking actions in an environment and receiving rewards or penalties.",
+    "example": "Reinforcement learning taught the AI to master chess and Go."
+  },
+  "context window": {
+    "term": "Context Window",
+    "category": "AI & Tech",
+    "meaning": "The maximum amount of text (measured in tokens) an AI model can consider at once when generating a response.",
+    "example": "A larger context window lets the model read an entire book in one prompt."
+  },
+  "vector database": {
+    "term": "Vector Database",
+    "category": "AI & Tech",
+    "meaning": "A specialized database designed to store and search high-dimensional embeddings by semantic similarity.",
+    "example": "The app uses a vector database to find relevant documents in milliseconds."
+  },
+  "zero-shot": {
+    "term": "Zero-shot",
+    "category": "AI & Tech",
+    "meaning": "Asking an AI model to perform a task it was not explicitly trained on, without giving any examples in the prompt.",
+    "example": "Zero-shot translation works even without sample translations."
+  },
+  "few-shot": {
+    "term": "Few-shot",
+    "category": "AI & Tech",
+    "meaning": "Providing a small number of examples inside a prompt to guide an AI model's output format or reasoning.",
+    "example": "Adding three examples enabled few-shot classification."
+  },
+  "synthetic data": {
+    "term": "Synthetic Data",
+    "category": "AI & Tech",
+    "meaning": "Artificially generated data (often created by AI or simulations) used to train or test models when real data is scarce.",
+    "example": "Self-driving cars train on synthetic data from virtual cities."
+  },
+  "distillation": {
+    "term": "Distillation",
+    "category": "AI & Tech",
+    "meaning": "Training a smaller, faster 'student' model to mimic the behavior of a larger, more capable 'teacher' model.",
+    "example": "Model distillation cut server costs by 80% with minimal quality loss."
+  },
+  "agentic": {
+    "term": "Agentic",
+    "category": "AI & Tech",
+    "meaning": "Describing AI systems that can autonomously plan, use tools, take multi-step actions, and pursue goals.",
+    "example": "Agentic workflows can browse, edit files, and run tests on their own."
+  },
+  "emergent": {
+    "term": "Emergent",
+    "category": "AI & Tech",
+    "meaning": "Properties or capabilities that appear unexpectedly when a system scales up, not explicitly programmed into individual parts.",
+    "example": "Reasoning skills were an emergent behavior at larger model scales."
+  },
+  "deterministic": {
+    "term": "Deterministic",
+    "category": "AI & Tech",
+    "meaning": "A system or process where the same input always produces the exact same output, with no randomness.",
+    "example": "Traditional code is deterministic, whereas generative AI is often probabilistic."
+  },
+  "stochastic": {
+    "term": "Stochastic",
+    "category": "AI & Tech",
+    "meaning": "Having a random probability distribution or pattern that can be analyzed statistically but not predicted precisely.",
+    "example": "Because sampling is stochastic, asking the same prompt twice can yield different phrasing."
+  },
+  "heuristic": {
+    "term": "Heuristic",
+    "category": "AI & Tech",
+    "meaning": "A practical shortcut or rule-of-thumb method for solving a problem quickly when an exact solution is too slow.",
+    "example": "Spam filters use heuristics alongside machine learning."
+  },
+  "latency": {
+    "term": "Latency",
+    "category": "AI & Tech",
+    "meaning": "The delay between sending a request or action and receiving the first response.",
+    "example": "Low latency is essential for natural voice conversations."
+  },
+  "throughput": {
+    "term": "Throughput",
+    "category": "AI & Tech",
+    "meaning": "The total amount of data or number of requests a system can process in a given amount of time.",
+    "example": "Batching requests increased GPU throughput."
+  },
+  "open source": {
+    "term": "Open Source",
+    "category": "AI & Tech",
+    "meaning": "Software or models whose source code or weights are publicly available to inspect, modify, and redistribute.",
+    "example": "Open source AI models let researchers audit how they behave."
+  },
+  "proprietary": {
+    "term": "Proprietary",
+    "category": "AI & Tech",
+    "meaning": "Privately owned technology or software whose internal code or weights are kept secret and controlled by a company.",
+    "example": "They switched from a proprietary API to a self-hosted model."
+  },
+  "arbitrage": {
+    "term": "Arbitrage",
+    "category": "Finance & Econ",
+    "meaning": "Taking advantage of a price difference for the same asset across two or more markets to make a risk-free or low-risk profit.",
+    "example": "Traders used currency arbitrage between Tokyo and London."
+  },
+  "liquidity": {
+    "term": "Liquidity",
+    "category": "Finance & Econ",
+    "meaning": "How quickly and easily an asset can be bought or sold for cash without drastically affecting its price.",
+    "example": "Public stocks have high liquidity compared to real estate."
+  },
+  "stagflation": {
+    "term": "Stagflation",
+    "category": "Finance & Econ",
+    "meaning": "An economic condition combining stagnant growth, high unemployment, and high inflation at the same time.",
+    "example": "Central banks fear stagflation because raising rates hurts growth while lowering rates fuels inflation."
+  },
+  "quantitative easing": {
+    "term": "Quantitative Easing",
+    "category": "Finance & Econ",
+    "meaning": "A central bank policy of buying government bonds or other assets to inject money into the economy and lower interest rates.",
+    "example": "Quantitative easing helped stabilize markets during the 2008 crisis."
+  },
+  "fiscal policy": {
+    "term": "Fiscal Policy",
+    "category": "Finance & Econ",
+    "meaning": "Government decisions on taxation and public spending used to influence the overall economy.",
+    "example": "Infrastructure spending is a classic tool of expansionary fiscal policy."
+  },
+  "monetary policy": {
+    "term": "Monetary Policy",
+    "category": "Finance & Econ",
+    "meaning": "Actions taken by a central bank (like setting interest rates) to control money supply and inflation.",
+    "example": "Tighter monetary policy aims to cool down inflation."
+  },
+  "yield curve": {
+    "term": "Yield Curve",
+    "category": "Finance & Econ",
+    "meaning": "A graph plotting interest rates of bonds with equal credit quality but different maturity dates.",
+    "example": "An inverted yield curve often signals an upcoming recession."
+  },
+  "derivatives": {
+    "term": "Derivatives",
+    "category": "Finance & Econ",
+    "meaning": "Financial contracts whose value is derived from an underlying asset, such as options, futures, or swaps.",
+    "example": "Airlines use fuel derivatives to hedge against oil price spikes."
+  },
+  "leverage": {
+    "term": "Leverage",
+    "category": "Finance & Econ",
+    "meaning": "Using borrowed capital to amplify potential returns on an investment (which also amplifies potential losses).",
+    "example": "Excessive leverage wiped out the hedge fund during the downturn."
+  },
+  "fiduciary": {
+    "term": "Fiduciary",
+    "category": "Finance & Econ",
+    "meaning": "A person or organization legally and ethically obligated to act in the best financial interest of another party.",
+    "example": "Board members have a fiduciary duty to shareholders."
+  },
+  "amortization": {
+    "term": "Amortization",
+    "category": "Finance & Econ",
+    "meaning": "Spreading out a loan repayment or the cost of an intangible asset into regular installments over time.",
+    "example": "Mortgage amortization pays off both interest and principal each month."
+  },
+  "solvency": {
+    "term": "Solvency",
+    "category": "Finance & Econ",
+    "meaning": "A company's or individual's ability to meet long-term financial obligations and debts.",
+    "example": "Auditors checked the bank's solvency after the market panic."
+  },
+  "valuation": {
+    "term": "Valuation",
+    "category": "Finance & Econ",
+    "meaning": "The analytical process of determining the current or projected economic worth of an asset or company.",
+    "example": "The startup raised funding at a $100 million valuation."
+  },
+  "capex": {
+    "term": "CapEx",
+    "category": "Finance & Econ",
+    "meaning": "Capital Expenditures: money a company spends to buy, upgrade, or maintain long-term physical assets like servers or factories.",
+    "example": "Tech giants are spending billions in CapEx on AI data centers."
+  },
+  "ebitda": {
+    "term": "EBITDA",
+    "category": "Finance & Econ",
+    "meaning": "Earnings Before Interest, Taxes, Depreciation, and Amortization — a measure of core operating profitability.",
+    "example": "Investors looked at EBITDA margins to compare both companies."
+  },
+  "moat": {
+    "term": "Moat",
+    "category": "Business & Strategy",
+    "meaning": "A sustainable competitive advantage that protects a business from rivals stealing its market share.",
+    "example": "Network effects create a strong moat for social platforms."
+  },
+  "asymmetric": {
+    "term": "Asymmetric",
+    "category": "Strategy & Logic",
+    "meaning": "Uneven or imbalanced; in investing or strategy, when potential upside far outweighs potential downside (or vice versa).",
+    "example": "Early-stage startups offer an asymmetric risk-reward profile."
+  },
+  "fungible": {
+    "term": "Fungible",
+    "category": "Finance & Econ",
+    "meaning": "Interchangeable; one unit of an asset is identical in value and function to any other unit (e.g., cash or gold).",
+    "example": "Dollar bills are fungible, whereas original paintings are non-fungible."
+  },
+  "macroeconomic": {
+    "term": "Macroeconomic",
+    "category": "Finance & Econ",
+    "meaning": "Relating to the large-scale economy as a whole, including GDP, inflation, unemployment, and interest rates.",
+    "example": "Macroeconomic headwinds slowed consumer spending."
+  },
+  "microeconomic": {
+    "term": "Microeconomic",
+    "category": "Finance & Econ",
+    "meaning": "Relating to the behavior of individual consumers, households, and firms in making resource decisions.",
+    "example": "Microeconomic incentives explain how pricing affects demand."
+  },
+  "hyperinflation": {
+    "term": "Hyperinflation",
+    "category": "Finance & Econ",
+    "meaning": "Extremely rapid, out-of-control inflation where prices surge dramatically and currency rapidly loses value.",
+    "example": "Hyperinflation forced citizens to spend wages immediately."
+  },
+  "tariff": {
+    "term": "Tariff",
+    "category": "Finance & Econ",
+    "meaning": "A tax or duty imposed by a government on imported or exported goods.",
+    "example": "New tariffs raised the price of imported electronics."
+  },
+  "subsidy": {
+    "term": "Subsidy",
+    "category": "Finance & Econ",
+    "meaning": "Financial support granted by a government to an industry or business to keep prices low or encourage production.",
+    "example": "Solar energy grew rapidly thanks to government subsidies."
+  },
+  "collateral": {
+    "term": "Collateral",
+    "category": "Finance & Econ",
+    "meaning": "An asset pledged by a borrower to a lender as security for a loan, which can be seized if the borrower defaults.",
+    "example": "The house serves as collateral for a home loan."
+  },
+  "underwriting": {
+    "term": "Underwriting",
+    "category": "Finance & Econ",
+    "meaning": "The process by which a bank or insurer evaluates the risk of a loan, policy, or stock offering and sets its terms.",
+    "example": "Automated underwriting sped up loan approvals."
+  },
+  "runway": {
+    "term": "Runway",
+    "category": "Business & Strategy",
+    "meaning": "How many months a startup can keep operating before it runs out of cash at its current spending rate.",
+    "example": "Cutting expenses extended the company's runway to 18 months."
+  },
+  "burn rate": {
+    "term": "Burn Rate",
+    "category": "Business & Strategy",
+    "meaning": "The pace at which a company spends its cash reserves before becoming profitable.",
+    "example": "Founders closely monitor their monthly burn rate."
+  },
+  "unit economics": {
+    "term": "Unit Economics",
+    "category": "Business & Strategy",
+    "meaning": "The direct revenues and costs associated with a single customer or unit sold.",
+    "example": "Growth only makes sense once your unit economics are positive."
+  },
+  "churn": {
+    "term": "Churn",
+    "category": "Business & Strategy",
+    "meaning": "The rate at which customers stop subscribing to or using a service over a given period.",
+    "example": "Reducing monthly churn doubled lifetime customer value."
+  },
+  "cognitive dissonance": {
+    "term": "Cognitive Dissonance",
+    "category": "Psychology",
+    "meaning": "Mental discomfort experienced when holding two conflicting beliefs, or when actions contradict personal beliefs.",
+    "example": "Cognitive dissonance often leads people to rationalize bad decisions."
+  },
+  "confirmation bias": {
+    "term": "Confirmation Bias",
+    "category": "Psychology",
+    "meaning": "The tendency to search for, interpret, and remember information in a way that confirms pre-existing beliefs.",
+    "example": "Confirmation bias makes us ignore evidence that challenges our view."
+  },
+  "metacognition": {
+    "term": "Metacognition",
+    "category": "Psychology",
+    "meaning": "Awareness and understanding of one's own thought processes — literally 'thinking about thinking.'",
+    "example": "Good learners practice metacognition to spot gaps in their knowledge."
+  },
+  "stoicism": {
+    "term": "Stoicism",
+    "category": "Philosophy",
+    "meaning": "An ancient philosophy teaching self-control, resilience, and focusing only on what is within your control.",
+    "example": "Stoicism emphasizes staying calm amidst external chaos."
+  },
+  "nihilism": {
+    "term": "Nihilism",
+    "category": "Philosophy",
+    "meaning": "The philosophical view that life has no intrinsic meaning, purpose, or objective moral value.",
+    "example": "Existentialists tried to answer nihilism by creating personal meaning."
+  },
+  "existentialism": {
+    "term": "Existentialism",
+    "category": "Philosophy",
+    "meaning": "A philosophy emphasizing individual freedom, choice, and responsibility in creating meaning in an indifferent world.",
+    "example": "Existentialism argues that existence precedes essence."
+  },
+  "utilitarianism": {
+    "term": "Utilitarianism",
+    "category": "Philosophy",
+    "meaning": "An ethical theory stating that the best action is the one that maximizes overall happiness and reduces suffering for the most people.",
+    "example": "Public health policies often rely on utilitarianism."
+  },
+  "epistemology": {
+    "term": "Epistemology",
+    "category": "Philosophy",
+    "meaning": "The branch of philosophy that studies the nature, origin, and limits of human knowledge — how we know what we know.",
+    "example": "Science and philosophy both wrestle with questions of epistemology."
+  },
+  "phenomenology": {
+    "term": "Phenomenology",
+    "category": "Philosophy",
+    "meaning": "The philosophical study of conscious experience from a first-person perspective.",
+    "example": "Phenomenology examines how we directly experience time and perception."
+  },
+  "dialectic": {
+    "term": "Dialectic",
+    "category": "Philosophy",
+    "meaning": "A method of reasoning or debate that resolves opposing ideas (thesis and antithesis) to reach a higher truth (synthesis).",
+    "example": "Through dialectic, both sides refined their arguments."
+  },
+  "hegemony": {
+    "term": "Hegemony",
+    "category": "Geopolitics & Soc",
+    "meaning": "Predominant political, economic, or cultural dominance of one group or nation over others.",
+    "example": "The podcast discussed shifts in global monetary hegemony."
+  },
+  "dichotomy": {
+    "term": "Dichotomy",
+    "category": "Philosophy & Logic",
+    "meaning": "A sharp division or contrast between two things that are presented as completely opposite or mutually exclusive.",
+    "example": "There is often a false dichotomy between speed and quality."
+  },
+  "paradox": {
+    "term": "Paradox",
+    "category": "Philosophy & Logic",
+    "meaning": "A seemingly self-contradictory statement or situation that may nonetheless reveal a deeper truth.",
+    "example": "The paradox of choice suggests too many options can make us less happy."
+  },
+  "nuance": {
+    "term": "Nuance",
+    "category": "General Rhetoric",
+    "meaning": "A subtle difference or shade of meaning, expression, or opinion that avoids oversimplification.",
+    "example": "Long-form podcasts allow for much more nuance than short clips."
+  },
+  "zeitgeist": {
+    "term": "Zeitgeist",
+    "category": "Culture & History",
+    "meaning": "The defining spirit, mood, or intellectual climate of a particular era in history.",
+    "example": "AI has become the dominant topic of today's zeitgeist."
+  },
+  "ethos": {
+    "term": "Ethos",
+    "category": "General Rhetoric",
+    "meaning": "The credibility, character, or ethical appeal of a speaker; also the guiding beliefs of a community.",
+    "example": "Openness and curiosity define the company's ethos."
+  },
+  "anecdotal": {
+    "term": "Anecdotal",
+    "category": "Science & Logic",
+    "meaning": "Based on personal stories or isolated examples rather than systematic, scientific evidence.",
+    "example": "While anecdotal reports are interesting, we need clinical trials."
+  },
+  "empirical": {
+    "term": "Empirical",
+    "category": "Science & Logic",
+    "meaning": "Based on observation, measurement, and experiment rather than pure theory or guesswork.",
+    "example": "The hypothesis was backed by empirical data."
+  },
+  "correlation": {
+    "term": "Correlation",
+    "category": "Science & Logic",
+    "meaning": "A statistical relationship where two variables tend to move together, without necessarily one causing the other.",
+    "example": "Correlation does not imply causation."
+  },
+  "causation": {
+    "term": "Causation",
+    "category": "Science & Logic",
+    "meaning": "A direct cause-and-effect relationship where one event actually produces another.",
+    "example": "Controlled experiments help prove causation."
+  },
+  "intrinsic": {
+    "term": "Intrinsic",
+    "category": "Psychology & Phil",
+    "meaning": "Belonging naturally to something; essential or originating from within rather than external rewards.",
+    "example": "Intrinsic motivation comes from genuine curiosity."
+  },
+  "extrinsic": {
+    "term": "Extrinsic",
+    "category": "Psychology & Phil",
+    "meaning": "Coming from outside; driven by external rewards like money, praise, or avoiding punishment.",
+    "example": "Bonuses are a form of extrinsic motivation."
+  },
+  "neuroplasticity": {
+    "term": "Neuroplasticity",
+    "category": "Science & Bio",
+    "meaning": "The brain's lifelong ability to reorganize itself by forming new neural connections in response to learning or injury.",
+    "example": "Practicing a new language boosts neuroplasticity."
+  },
+  "dopamine": {
+    "term": "Dopamine",
+    "category": "Science & Bio",
+    "meaning": "A neurotransmitter linked to motivation, reward anticipation, learning, and motor control.",
+    "example": "Social media feeds are designed to trigger dopamine loops."
+  },
+  "cortisol": {
+    "term": "Cortisol",
+    "category": "Science & Bio",
+    "meaning": "The body's primary stress hormone, which regulates metabolism, blood sugar, and the fight-or-flight response.",
+    "example": "Chronic sleep deprivation keeps cortisol levels elevated."
+  },
+  "sunk cost": {
+    "term": "Sunk Cost",
+    "category": "Economics & Psych",
+    "meaning": "Money, time, or effort already spent that cannot be recovered, yet often irrationally influences future decisions.",
+    "example": "Staying in a failing project because of past effort is the sunk cost fallacy."
+  },
+  "first principles": {
+    "term": "First Principles",
+    "category": "Strategy & Logic",
+    "meaning": "Breaking a complex problem down to its most basic, undeniable truths and reasoning up from there instead of copying by analogy.",
+    "example": "Physics relies heavily on reasoning from first principles."
+  },
+  "antifragile": {
+    "term": "Antifragile",
+    "category": "Strategy & Logic",
+    "meaning": "Systems or things that actually grow stronger, better, or more resilient when exposed to stress, volatility, and shocks.",
+    "example": "Human muscles are antifragile because controlled stress makes them stronger."
+  },
+  "black swan": {
+    "term": "Black Swan",
+    "category": "Strategy & Logic",
+    "meaning": "A rare, unpredictable event with massive impact that seems obvious only in hindsight.",
+    "example": "A global pandemic is often cited as a black swan event."
+  },
+  "homeostasis": {
+    "term": "Homeostasis",
+    "category": "Science & Bio",
+    "meaning": "The process by which living organisms maintain a stable internal environment (like temperature or pH) despite external changes.",
+    "example": "Sweating helps the body preserve thermal homeostasis."
+  },
+  "epigenetics": {
+    "term": "Epigenetics",
+    "category": "Science & Bio",
+    "meaning": "The study of how behaviors and environment cause changes that affect how genes are turned on or off without altering DNA sequence.",
+    "example": "Diet and stress can leave marks studied in epigenetics."
+  },
+  "crispr": {
+    "term": "CRISPR",
+    "category": "Science & Bio",
+    "meaning": "A revolutionary gene-editing technology that allows scientists to precisely cut and modify DNA sequences.",
+    "example": "CRISPR has opened new frontiers in treating genetic diseases."
+  },
+  "autophagy": {
+    "term": "Autophagy",
+    "category": "Science & Bio",
+    "meaning": "The body's cellular recycling process that breaks down and removes damaged proteins and organelles.",
+    "example": "Fasting and exercise can stimulate autophagy."
+  },
+  "circadian": {
+    "term": "Circadian",
+    "category": "Science & Bio",
+    "meaning": "Relating to natural, roughly 24-hour biological rhythms that regulate sleep, hormones, and alertness.",
+    "example": "Morning sunlight helps reset your circadian rhythm."
+  },
+  "microbiome": {
+    "term": "Microbiome",
+    "category": "Science & Bio",
+    "meaning": "The vast community of trillions of bacteria, fungi, and microbes living in and on the human body, especially the gut.",
+    "example": "Fiber-rich foods support a diverse gut microbiome."
+  },
+  "placebo": {
+    "term": "Placebo",
+    "category": "Science & Bio",
+    "meaning": "An inactive treatment or sugar pill that produces real perceived or physical improvements because the patient believes it works.",
+    "example": "Drug trials compare new medicines against a placebo group."
+  },
+  "efficacy": {
+    "term": "Efficacy",
+    "category": "Science & Bio",
+    "meaning": "The ability of a treatment, intervention, or policy to produce its intended beneficial result under ideal conditions.",
+    "example": "The trial measured the vaccine's efficacy at 92%."
+  },
+  "biomarker": {
+    "term": "Biomarker",
+    "category": "Science & Bio",
+    "meaning": "A measurable biological indicator (such as a blood protein or gene) used to assess health, disease, or treatment response.",
+    "example": "Blood glucose is a key biomarker for metabolic health."
+  },
+  "entropy": {
+    "term": "Entropy",
+    "category": "Science & Physics",
+    "meaning": "A measure of disorder, randomness, or unavailable energy in a system, which naturally tends to increase over time.",
+    "example": "Without maintenance, any organization drifts toward entropy."
+  },
+  "quantum entanglement": {
+    "term": "Quantum Entanglement",
+    "category": "Science & Physics",
+    "meaning": "A phenomenon where two particles become linked so that measuring the state of one instantaneously determines the state of the other.",
+    "example": "Quantum entanglement enables ultra-secure quantum communication."
+  },
+  "singularity": {
+    "term": "Singularity",
+    "category": "Science & Tech",
+    "meaning": "A point of infinite density (like a black hole's center) or a hypothetical future moment when AI surpasses human intelligence and triggers rapid change.",
+    "example": "Futurists debate when a technological singularity might occur."
+  },
+  "antitrust": {
+    "term": "Antitrust",
+    "category": "Law & Business",
+    "meaning": "Laws and regulations designed to promote fair competition and prevent monopolies or anti-competitive practices.",
+    "example": "Regulators filed an antitrust lawsuit against the merger."
+  },
+  "monopoly": {
+    "term": "Monopoly",
+    "category": "Law & Business",
+    "meaning": "A market structure where a single company or entity is the sole provider of a product or service with no close substitutes.",
+    "example": "Without competition, a monopoly can raise prices freely."
+  },
+  "oligopoly": {
+    "term": "Oligopoly",
+    "category": "Law & Business",
+    "meaning": "A market dominated by a small number of large firms that hold most of the market share.",
+    "example": "Commercial aircraft manufacturing is a global oligopoly."
+  },
+  "jurisdiction": {
+    "term": "Jurisdiction",
+    "category": "Law & Geopolitics",
+    "meaning": "The official legal authority of a court or government to make decisions and enforce laws within a specific territory or domain.",
+    "example": "Cross-border data privacy raises complex jurisdiction questions."
+  },
+  "precedent": {
+    "term": "Precedent",
+    "category": "Law & Geopolitics",
+    "meaning": "An earlier event, legal ruling, or action regarded as an example or guide to be followed in future similar cases.",
+    "example": "The Supreme Court decision set a major legal precedent."
+  },
+  "litigation": {
+    "term": "Litigation",
+    "category": "Law & Business",
+    "meaning": "The process of taking legal action or resolving disputes through the court system.",
+    "example": "Both companies settled out of court to avoid years of litigation."
+  },
+  "due diligence": {
+    "term": "Due Diligence",
+    "category": "Law & Business",
+    "meaning": "A thorough investigation or audit of a business, contract, or investment before signing an agreement.",
+    "example": "Investors spent six weeks on due diligence before wiring funds."
+  },
+  "scalability": {
+    "term": "Scalability",
+    "category": "Business & Tech",
+    "meaning": "The capacity of a system, network, or business model to handle growing amounts of work or users without breaking down.",
+    "example": "Cloud architecture gave the app instant scalability."
+  },
+  "bottleneck": {
+    "term": "Bottleneck",
+    "category": "Business & Tech",
+    "meaning": "A single point of congestion in a system or process that slows down the entire workflow.",
+    "example": "Chip packaging became the main bottleneck in AI hardware supply."
+  },
+  "paradigm": {
+    "term": "Paradigm",
+    "category": "General Rhetoric",
+    "meaning": "A fundamental model, framework, or pattern of thinking that shapes how people understand a field.",
+    "example": "Mobile computing triggered a major paradigm shift."
+  },
+  "sovereignty": {
+    "term": "Sovereignty",
+    "category": "Law & Geopolitics",
+    "meaning": "Supreme authority and self-governance of a state over its own territory and affairs without outside interference.",
+    "example": "Countries are investing in sovereign AI to protect national sovereignty."
+  },
+  "meritocracy": {
+    "term": "Meritocracy",
+    "category": "Society & Politics",
+    "meaning": "A system in which advancement and leadership are earned based on ability, talent, and achievement rather than wealth or status.",
+    "example": "Debates continue over how close modern society is to a true meritocracy."
+  },
+  "bureaucracy": {
+    "term": "Bureaucracy",
+    "category": "Society & Politics",
+    "meaning": "A system of administration characterized by strict rules, hierarchies, and procedures, often criticized for slowness.",
+    "example": "Excessive bureaucracy delayed the permit for months."
+  },
+  "pragmatic": {
+    "term": "Pragmatic",
+    "category": "General Rhetoric",
+    "meaning": "Dealing with things sensibly and realistically in a way based on practical results rather than ideal theory.",
+    "example": "She took a pragmatic approach to shipping the product on time."
+  },
+  "ubiquitous": {
+    "term": "Ubiquitous",
+    "category": "General Rhetoric",
+    "meaning": "Present, appearing, or found everywhere at the same time.",
+    "example": "Smartphones have become ubiquitous in daily life."
+  },
+  "esoteric": {
+    "term": "Esoteric",
+    "category": "General Rhetoric",
+    "meaning": "Intended for or likely to be understood by only a small number of people with specialized knowledge.",
+    "example": "The speaker simplified esoteric math concepts for the audience."
+  },
+  "ambiguous": {
+    "term": "Ambiguous",
+    "category": "General Rhetoric",
+    "meaning": "Open to more than one interpretation; unclear or inexact.",
+    "example": "The contract wording was dangerously ambiguous."
+  },
+  "ambivalent": {
+    "term": "Ambivalent",
+    "category": "Psychology",
+    "meaning": "Having mixed feelings or contradictory ideas about someone or something at the same time.",
+    "example": "Many listeners felt ambivalent about the new technology."
+  },
+  "catalyst": {
+    "term": "Catalyst",
+    "category": "General Rhetoric",
+    "meaning": "An event, person, or substance that precipitates or accelerates significant change.",
+    "example": "Remote work acted as a catalyst for urban migration."
+  },
+  "ramification": {
+    "term": "Ramification",
+    "category": "General Rhetoric",
+    "meaning": "A complex or unwelcome consequence of an action or event.",
+    "example": "Few predicted the global ramifications of the policy."
+  },
+  "mitigate": {
+    "term": "Mitigate",
+    "category": "General Rhetoric",
+    "meaning": "To make something less severe, harmful, or painful.",
+    "example": "Diversifying suppliers helps mitigate supply-chain risk."
+  },
+  "exacerbate": {
+    "term": "Exacerbate",
+    "category": "General Rhetoric",
+    "meaning": "To make a problem, bad situation, or negative feeling worse.",
+    "example": "High housing costs exacerbate inequality."
+  },
+  "proliferate": {
+    "term": "Proliferate",
+    "category": "General Rhetoric",
+    "meaning": "To increase rapidly in numbers or multiply quickly.",
+    "example": "AI coding tools have started to proliferate across startups."
+  },
+  "juxtaposition": {
+    "term": "Juxtaposition",
+    "category": "General Rhetoric",
+    "meaning": "Placing two contrasting things side by side to highlight their differences or create an interesting effect.",
+    "example": "The documentary used a sharp juxtaposition of wealth and poverty."
+  },
+  "plethora": {
+    "term": "Plethora",
+    "category": "General Rhetoric",
+    "meaning": "A large or excessive amount of something.",
+    "example": "Podcasters now have a plethora of editing tools."
+  },
+  "myriad": {
+    "term": "Myriad",
+    "category": "General Rhetoric",
+    "meaning": "A countless or extremely great number of people or things.",
+    "example": "Founders face a myriad of challenges in year one."
+  },
+  "conundrum": {
+    "term": "Conundrum",
+    "category": "General Rhetoric",
+    "meaning": "A confusing and difficult problem or question with no easy answer.",
+    "example": "Balancing privacy with personalization is a classic conundrum."
+  },
+  "caveat": {
+    "term": "Caveat",
+    "category": "General Rhetoric",
+    "meaning": "A warning or condition attached to an agreement, statement, or finding.",
+    "example": "The study is promising, with one important caveat."
+  },
+  "panacea": {
+    "term": "Panacea",
+    "category": "General Rhetoric",
+    "meaning": "A supposed universal solution or cure-all for every difficulty or disease.",
+    "example": "AI is powerful, but it is not a panacea for bad management."
+  },
+  "anomaly": {
+    "term": "Anomaly",
+    "category": "Science & Logic",
+    "meaning": "Something that deviates from what is standard, normal, or expected.",
+    "example": "The sensor flagged a temperature anomaly in the server rack."
+  },
+  "rhetoric": {
+    "term": "Rhetoric",
+    "category": "General Rhetoric",
+    "meaning": "The art of effective or persuasive speaking and writing, sometimes used to describe impressive language lacking substance.",
+    "example": "Political rhetoric often overshadows policy details."
+  },
+  "sophistry": {
+    "term": "Sophistry",
+    "category": "Philosophy & Logic",
+    "meaning": "The use of clever but false arguments, especially with the intention of deceiving.",
+    "example": "He dismissed the opponent's claim as pure sophistry."
+  },
+  "hyperbole": {
+    "term": "Hyperbole",
+    "category": "General Rhetoric",
+    "meaning": "Exaggerated statements or claims not meant to be taken literally.",
+    "example": "Saying the app will change everything overnight was pure hyperbole."
+  },
+  "skepticism": {
+    "term": "Skepticism",
+    "category": "Philosophy & Logic",
+    "meaning": "A questioning attitude or doubt as to the truth of something until solid evidence is provided.",
+    "example": "Healthy skepticism is essential when evaluating bold claims."
+  },
+  "altruism": {
+    "term": "Altruism",
+    "category": "Philosophy & Psych",
+    "meaning": "Selfless concern for the well-being of others without expecting personal reward.",
+    "example": "Effective altruism tries to maximize the good each donated dollar does."
+  },
+  "catharsis": {
+    "term": "Catharsis",
+    "category": "Psychology",
+    "meaning": "The process of releasing strong or repressed emotions, bringing psychological relief.",
+    "example": "Writing in a journal can provide emotional catharsis."
+  },
+  "ontology": {
+    "term": "Ontology",
+    "category": "Philosophy & AI",
+    "meaning": "In philosophy, the study of what exists; in tech/AI, a structured framework of concepts and relationships in a domain.",
+    "example": "Enterprise AI systems often map data to a shared ontology."
+  },
+  "hyperparameter": {
+    "term": "Hyperparameter",
+    "category": "AI & Tech",
+    "meaning": "A configuration setting (like learning rate) chosen before training an AI model that controls how the training process works.",
+    "example": "Tuning hyperparameters can dramatically improve accuracy."
+  },
+  "rag": {
+    "term": "RAG (Retrieval-Augmented Generation)",
+    "category": "AI & Tech",
+    "meaning": "A technique where an AI model retrieves relevant facts from an external database before generating an answer, reducing hallucinations.",
+    "example": "RAG lets a chatbot answer questions using your company's latest docs."
+  },
+  "saas": {
+    "term": "SaaS (Software as a Service)",
+    "category": "Business & Tech",
+    "meaning": "Cloud-based software delivered over the internet on a subscription basis rather than installed locally.",
+    "example": "Most modern B2B tools operate on a SaaS model."
+  },
+  "b2b": {
+    "term": "B2B (Business-to-Business)",
+    "category": "Business & Tech",
+    "meaning": "Commerce or transactions conducted directly between one business and another, rather than individual consumers.",
+    "example": "B2B sales cycles are usually longer than consumer sales."
+  },
+  "b2c": {
+    "term": "B2C (Business-to-Consumer)",
+    "category": "Business & Tech",
+    "meaning": "Business models that sell products or services directly to individual end consumers.",
+    "example": "Streaming apps are classic B2C products."
+  },
+  "disruption": {
+    "term": "Disruption",
+    "category": "Business & Strategy",
+    "meaning": "An innovation that creates a new market or value network and eventually displaces established market leaders.",
+    "example": "Digital streaming caused massive disruption in physical media."
+  },
+  "synergy": {
+    "term": "Synergy",
+    "category": "Business & Strategy",
+    "meaning": "The interaction of two or more organizations or elements so their combined effect is greater than the sum of their separate effects.",
+    "example": "The merger aimed for product synergy across both teams."
+  },
+  "ideology": {
+    "term": "Ideology",
+    "category": "Society & Politics",
+    "meaning": "A system of ideas and ideals, especially one that forms the basis of economic or political theory and policy.",
+    "example": "Debates can stall when ideology overrides practical data."
+  },
+  "polarity": {
+    "term": "Polarity",
+    "category": "General Rhetoric",
+    "meaning": "The state of having two opposite or contradictory tendencies, opinions, or poles.",
+    "example": "Political polarity has grown sharper in online discourse."
+  },
+  "consensus": {
+    "term": "Consensus",
+    "category": "General Rhetoric",
+    "meaning": "General agreement among a group of people or experts.",
+    "example": "There is broad scientific consensus on the underlying physics."
+  },
+  "synthesis": {
+    "term": "Synthesis",
+    "category": "Philosophy & Logic",
+    "meaning": "The combination of different ideas, components, or elements to form a connected whole.",
+    "example": "The book is a brilliant synthesis of history and economics."
+  },
+  "trajectory": {
+    "term": "Trajectory",
+    "category": "General Rhetoric",
+    "meaning": "The path followed by a projectile, or the general direction and pace of development over time.",
+    "example": "The company's growth trajectory accelerated after launch."
+  },
+  "inflection point": {
+    "term": "Inflection Point",
+    "category": "Business & Strategy",
+    "meaning": "A critical moment when a significant change occurs in the direction or momentum of a trend or business.",
+    "example": "Falling GPU costs marked an inflection point for startups."
+  },
+  "exponential": {
+    "term": "Exponential",
+    "category": "Science & Math",
+    "meaning": "A rate of growth or change that becomes increasingly rapid in proportion to the growing total size.",
+    "example": "Computing power followed an exponential curve for decades."
+  },
+  "logarithmic": {
+    "term": "Logarithmic",
+    "category": "Science & Math",
+    "meaning": "A scale or growth pattern where each step represents a fixed multiple (e.g., 10x), slowing down visually as numbers grow.",
+    "example": "Decibels and earthquake magnitudes use a logarithmic scale."
+  },
+  "orthogonal": {
+    "term": "Orthogonal",
+    "category": "Science & Logic",
+    "meaning": "At right angles; in discussions, two issues that are statistically or conceptually independent and unrelated.",
+    "example": "That design choice is orthogonal to our security problem."
+  },
+  "taxonomy": {
+    "term": "Taxonomy",
+    "category": "Science & Logic",
+    "meaning": "A systematic scheme of classification that organizes concepts, species, or items into categories.",
+    "example": "Researchers proposed a new taxonomy for AI failure modes."
+  },
+  "axiom": {
+    "term": "Axiom",
+    "category": "Philosophy & Math",
+    "meaning": "A statement or proposition regarded as self-evidently true and used as a starting point for reasoning.",
+    "example": "Geometry is built on a small set of foundational axioms."
+  },
+  "corollary": {
+    "term": "Corollary",
+    "category": "Philosophy & Math",
+    "meaning": "A proposition or consequence that follows naturally from something already proven.",
+    "example": "A corollary of faster chips is higher energy demand."
+  },
+  "postulate": {
+    "term": "Postulate",
+    "category": "Philosophy & Science",
+    "meaning": "To suggest or assume the existence or truth of something as a basis for reasoning or discussion.",
+    "example": "Physicists postulate new particles before detecting them."
+  },
+  "teleology": {
+    "term": "Teleology",
+    "category": "Philosophy",
+    "meaning": "The explanation of phenomena by the purpose or goal they serve rather than by the cause that produced them.",
+    "example": "Evolutionary biology avoids teleology when explaining traits."
+  },
+  "solipsism": {
+    "term": "Solipsism",
+    "category": "Philosophy",
+    "meaning": "The philosophical idea that only one's own mind is sure to exist, and everything outside is uncertain.",
+    "example": "He joked that social media encourages digital solipsism."
+  },
+  "dunning-kruger": {
+    "term": "Dunning-Kruger Effect",
+    "category": "Psychology",
+    "meaning": "A cognitive bias where people with limited knowledge in a domain overestimate their competence, while experts may underestimate theirs.",
+    "example": "The Dunning-Kruger effect explains why beginners often feel overconfident."
+  },
+  "impostor syndrome": {
+    "term": "Impostor Syndrome",
+    "category": "Psychology",
+    "meaning": "A psychological pattern in which an individual doubts their skills and fears being exposed as a fraud despite clear competence.",
+    "example": "Even senior engineers experience impostor syndrome."
+  },
+  "neurotransmitter": {
+    "term": "Neurotransmitter",
+    "category": "Science & Bio",
+    "meaning": "A chemical messenger that transmits signals across a synapse from one neuron to another in the nervous system.",
+    "example": "Serotonin is a neurotransmitter involved in mood regulation."
+  },
+  "serotonin": {
+    "term": "Serotonin",
+    "category": "Science & Bio",
+    "meaning": "A key neurotransmitter and hormone that helps regulate mood, sleep, appetite, and digestion.",
+    "example": "Most serotonin is actually produced in the gut."
+  },
+  "metabolism": {
+    "term": "Metabolism",
+    "category": "Science & Bio",
+    "meaning": "The sum of all chemical reactions in a living organism that convert food into energy and building blocks for cells.",
+    "example": "Muscle mass plays a big role in resting metabolism."
+  },
+  "longevity": {
+    "term": "Longevity",
+    "category": "Science & Bio",
+    "meaning": "Long duration of individual life, often studied alongside 'healthspan' (years lived in good health).",
+    "example": "Longevity podcasts focus on sleep, exercise, and nutrition."
+  },
+  "decentralized": {
+    "term": "Decentralized",
+    "category": "Tech & Crypto",
+    "meaning": "Distributed across multiple nodes or participants rather than controlled by a single central authority.",
+    "example": "Decentralized networks have no single point of failure."
+  },
+  "cryptography": {
+    "term": "Cryptography",
+    "category": "Tech & Security",
+    "meaning": "The practice and study of techniques for securing communication and data against unauthorized access.",
+    "example": "End-to-end encryption relies on modern cryptography."
+  },
+  "zero-sum": {
+    "term": "Zero-sum",
+    "category": "Economics & Game Theory",
+    "meaning": "A situation in which one person's or group's gain is equivalent to another's loss, so the net change is zero.",
+    "example": "Trade is positive-sum, not a zero-sum game."
+  },
+  "game theory": {
+    "term": "Game Theory",
+    "category": "Economics & Strategy",
+    "meaning": "The mathematical study of strategic decision-making among rational actors whose outcomes depend on each other's choices.",
+    "example": "Game theory explains why competitors sometimes cooperate."
+  },
+  "nash equilibrium": {
+    "term": "Nash Equilibrium",
+    "category": "Economics & Game Theory",
+    "meaning": "A stable state in a game where no player can gain a better outcome by unilaterally changing their own strategy.",
+    "example": "Both companies matching prices reached a Nash equilibrium."
+  },
+  "externality": {
+    "term": "Externality",
+    "category": "Finance & Econ",
+    "meaning": "A side effect or consequence of an economic activity that affects unrelated third parties (e.g., pollution or education).",
+    "example": "Carbon emissions are a classic negative externality."
+  },
+  "moral hazard": {
+    "term": "Moral Hazard",
+    "category": "Finance & Econ",
+    "meaning": "A situation where one party takes greater risks because another party bears the cost if things go wrong.",
+    "example": "Guaranteed bank bailouts can create moral hazard."
+  },
+  "incentive": {
+    "term": "Incentive",
+    "category": "Economics & Psych",
+    "meaning": "A reward or penalty that motivates people or organizations to act in a particular way.",
+    "example": "Show me the incentive, and I will show you the outcome."
+  },
+  "mercurial": {
+    "term": "Mercurial",
+    "category": "General Rhetoric",
+    "meaning": "Subject to sudden or unpredictable changes of mood or mind.",
+    "example": "The founder was brilliant but had a mercurial temperament."
+  },
+  "cogent": {
+    "term": "Cogent",
+    "category": "General Rhetoric",
+    "meaning": "Clear, logical, and convincing.",
+    "example": "She made a cogent argument for restructuring the team."
+  },
+  "ephemeral": {
+    "term": "Ephemeral",
+    "category": "General Rhetoric",
+    "meaning": "Lasting for a very short time.",
+    "example": "Social media trends are often ephemeral."
+  },
+  "pernicious": {
+    "term": "Pernicious",
+    "category": "General Rhetoric",
+    "meaning": "Having a harmful effect, especially in a gradual or subtle way.",
+    "example": "Chronic stress has a pernicious effect on memory."
+  },
+  "ostensibly": {
+    "term": "Ostensibly",
+    "category": "General Rhetoric",
+    "meaning": "Apparently or purportedly, but perhaps not actually.",
+    "example": "The meeting was ostensibly about budgets, though really about leadership."
+  },
+  "axiomatic": {
+    "term": "Axiomatic",
+    "category": "Philosophy & Logic",
+    "meaning": "Self-evident or unquestionable.",
+    "example": "In software engineering, testing is treated as axiomatic."
+  },
+  "algorithm": {
+    "term": "Algorithm",
+    "category": "AI & Tech",
+    "meaning": "A step-by-step set of rules or mathematical instructions a computer follows to solve a problem or make a decision.",
+    "example": "Recommendation algorithms decide which videos appear on your feed."
+  },
+  "autonomous": {
+    "term": "Autonomous",
+    "category": "AI & Tech",
+    "meaning": "Able to operate independently and make decisions without direct human control.",
+    "example": "Autonomous vehicles use sensors and AI to navigate traffic."
+  },
+  "volatility": {
+    "term": "Volatility",
+    "category": "Finance & Econ",
+    "meaning": "How rapidly and unpredictably the price of an asset or market swings up and down.",
+    "example": "Crypto markets are known for extreme volatility."
+  },
+  "counterintuitive": {
+    "term": "Counterintuitive",
+    "category": "Strategy & Logic",
+    "meaning": "Contrary to what common sense or intuition would naturally lead you to expect.",
+    "example": "It is counterintuitive, but slowing down often helps teams ship faster."
+  },
+  "compounding": {
+    "term": "Compounding",
+    "category": "Finance & Strategy",
+    "meaning": "The process where gains or improvements build on top of previous gains, creating accelerating growth over time.",
+    "example": "Knowledge and investments both benefit from compounding."
+  },
+  "unprecedented": {
+    "term": "Unprecedented",
+    "category": "General Rhetoric",
+    "meaning": "Never done, experienced, or known before in history.",
+    "example": "The speed of AI adoption has been unprecedented."
+  },
+  "inherent": {
+    "term": "Inherent",
+    "category": "General Rhetoric",
+    "meaning": "Existing in something as a permanent, essential, or built-in characteristic.",
+    "example": "Every investment carries inherent risk."
+  },
+  "inevitable": {
+    "term": "Inevitable",
+    "category": "General Rhetoric",
+    "meaning": "Certain to happen; impossible to avoid or prevent.",
+    "example": "With rising costs, automation became inevitable."
+  },
+  "abstraction": {
+    "term": "Abstraction",
+    "category": "AI & Tech",
+    "meaning": "Hiding complex underlying details behind a simpler interface or higher-level concept.",
+    "example": "Modern programming languages provide layers of abstraction over hardware."
+  },
+  "iteration": {
+    "term": "Iteration",
+    "category": "Business & Tech",
+    "meaning": "Repeating a process or design cycle to refine and improve a product step by step.",
+    "example": "Rapid iteration helped them find product-market fit."
+  },
+  "benchmark": {
+    "term": "Benchmark",
+    "category": "AI & Business",
+    "meaning": "A standard test or point of reference used to measure and compare performance.",
+    "example": "The new model topped every coding benchmark."
+  },
+  "hypothetical": {
+    "term": "Hypothetical",
+    "category": "Science & Logic",
+    "meaning": "Based on an imagined scenario or proposed assumption rather than confirmed reality.",
+    "example": "Let's test this with a hypothetical example."
+  },
+  "phenomenon": {
+    "term": "Phenomenon",
+    "category": "Science & Rhetoric",
+    "meaning": "An observable fact, event, or trend, especially one whose cause is remarkable or worth studying.",
+    "example": "Sleep paralysis is a widely studied neurological phenomenon."
+  },
+  "resilience": {
+    "term": "Resilience",
+    "category": "Psychology & Strategy",
+    "meaning": "The capacity to recover quickly from difficulties, setbacks, or system failures.",
+    "example": "Supply-chain resilience became a top priority for executives."
+  },
+  "infrastructure": {
+    "term": "Infrastructure",
+    "category": "Business & Tech",
+    "meaning": "The foundational physical or digital systems (like power grids, servers, or networks) needed for an organization or society to operate.",
+    "example": "Cloud infrastructure powers most modern web apps."
+  },
+  "ecosystem": {
+    "term": "Ecosystem",
+    "category": "Business & Tech",
+    "meaning": "An interconnected network of products, developers, partners, and users that support and depend on one another.",
+    "example": "Apple's hardware and software form a tightly integrated ecosystem."
+  },
+  "geopolitical": {
+    "term": "Geopolitical",
+    "category": "Law & Geopolitics",
+    "meaning": "Relating to how geography, economics, and politics influence international relations and global power.",
+    "example": "Semiconductor manufacturing has become a major geopolitical issue."
+  },
+  "profound": {
+    "term": "Profound",
+    "category": "General Rhetoric",
+    "meaning": "Very great, deep, or intense; showing deep insight or far-reaching impact.",
+    "example": "The printing press had a profound impact on literacy."
+  },
+  "transparency": {
+    "term": "Transparency",
+    "category": "Business & Society",
+    "meaning": "Operating openly so that decisions, data, and processes are easy for others to see and verify.",
+    "example": "Financial transparency builds trust with investors."
+  }
+}
